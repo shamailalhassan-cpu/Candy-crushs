@@ -1,0 +1,6 @@
+{
+  "name": "Sugar Pop",
+  "description": "Glossy 8x8 Match-3 candy puzzle game with row and column power-up blasters, cascading combos, and synthesized audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

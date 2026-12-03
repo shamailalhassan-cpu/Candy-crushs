@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Sugar Pop</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_best">BEST</string>
+    <string name="label_moves">MOVES</string>
+    <string name="cd_sound_on">Mute sound effects</string>
+    <string name="cd_sound_off">Unmute sound effects</string>
+    <string name="cd_restart_game">Restart game</string>
+    <string name="shuffling_banner">No moves left — Shuffling!</string>
+    <string name="power_up_hint">Match 4+ for Row &amp; Column Blasters!</string>
+    <string name="game_over_title">Out of Moves!</string>
+    <string name="game_over_new_record">New Best Score!</string>
+    <string name="game_over_final_score">Final Score</string>
+    <string name="game_over_best_score">Best Score</string>
+    <string name="game_over_max_combo">Max Combo</string>
+    <string name="game_over_blasters">Blasters Fired</string>
+    <string name="action_play_again">Play Again</string>
+</resources>
